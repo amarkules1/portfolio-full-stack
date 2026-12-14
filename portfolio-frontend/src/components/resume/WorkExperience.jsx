@@ -9,6 +9,7 @@ const WorkExperience = () => {
       timeline: "November 2025 to Present",
       isCurrent: true,
       details: [
+        "Designs secure, context-aware AI solutions with integrated analytics and reporting capabilities for both internal and external stakeholders.",
         "Develops analytics dashboards using data visualization best practices, working with stakeholders to provide insights for franchisees and internal marketing and finance departments.",
         "Leverages Databricks and Azure cloud tools to build out ETL pipelines, improving performance, robustness, and cost efficiency while building out our data lake solution.",
         "Works with internal stakeholders to provide in-depth data analysis in support of company needs and initiatives, such as marketing campaigns and financial reporting needs.",
