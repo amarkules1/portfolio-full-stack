@@ -90,7 +90,7 @@ const Navigation = () => {
                   Resume
                 </NavLink>
               </li>
-              <li>
+              {/* <li>
                 <NavLink
                   className={({ isActive }) =>
                     `custom-nav-link ${isActive ? "active" : ""}`
@@ -100,7 +100,7 @@ const Navigation = () => {
                 >
                   Blog
                 </NavLink>
-              </li>
+              </li> */}
               <li>
                 <NavLink
                   className={({ isActive }) =>
